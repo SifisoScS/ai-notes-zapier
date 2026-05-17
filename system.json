@@ -1,0 +1,19 @@
+{
+  "system": "ai-notes",
+  "role": "module",
+  "related": [
+    "core-ai-notes",
+    "module-ai-notes-api",
+    "utility-ai-notes-cli",
+    "module-ai-notes-auth",
+    "ai-notes-slack",
+    "ai-notes-email",
+    "ai-notes-whatsapp",
+    "ai-notes-discord",
+    "ai-notes-github",
+    "ai-notes-notion",
+    "ai-notes-stripe",
+    "ai-notes-webhook",
+    "ai-notes-teams"
+  ]
+}
